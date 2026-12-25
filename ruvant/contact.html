@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Ruvant Digital</title>
+<meta name="description" content="Tell Ruvant about your website project and we will contact you to arrange a consultation.">
+<meta property="og:title" content="Contact | Ruvant Digital">
+<meta property="og:description" content="Tell Ruvant about your website project and we will contact you to arrange a consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..600&family=Source+Sans+3:wght@700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="n" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="work.html">Our Work</a><a href="pricing.html">Pricing</a></nav>
+  <a class="logo" href="index.html" aria-label="Ruvant Digital home"><span class="lg">ruvant.</span><small>DIGITAL</small></a>
+  <button class="menu" type="button" aria-expanded="false">Menu</button>
+  <nav class="n e" aria-label="More"><a href="process.html">Our Process</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a><a class="b" href="contact.html">Start a Project</a></nav>
+</header>
+<main id="main" data-layout="contact">
+<div class="contact-desk">
+<section class="l on-lilac pad" id="contact"><div class="ct"><div><h1>Tell us about your project</h1><p style="font-size:18px">Send your inquiry and we will contact you to arrange a phone or virtual consultation.</p><div class="dir"><a href="tel:+16783839713">(678) 383-9713</a><a href="mailto:HelloRuvantdigital@gmail.com">HelloRuvantdigital@gmail.com</a></div><img class="site-art art-inquiry" src="images/ruvant-site-art/on-green/envelope.svg" width="460" height="360" alt="" aria-hidden="true" loading="lazy"></div><div class="fm"><form id="inquiry" novalidate><div class="fg">
+<div class="f "><label for="name">Full name</label><input type="text" id="name" name="name" aria-describedby="name-error" required data-empty="Enter your full name." autocomplete="name"><div class="er" id="name-error" role="alert"></div></div>
+<div class="f "><label for="business">Business name</label><input type="text" id="business" name="business" aria-describedby="business-error" required data-empty="Enter your business name." autocomplete="organization"><div class="er" id="business-error" role="alert"></div></div>
+<div class="f "><label for="email">Email address</label><input type="email" id="email" name="email" aria-describedby="email-error" required data-empty="Enter your email address." autocomplete="email"><div class="er" id="email-error" role="alert"></div></div>
+<div class="f "><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" aria-describedby="phone-error" required data-empty="Enter your phone number." autocomplete="tel"><div class="er" id="phone-error" role="alert"></div></div>
+<div class="f "><label for="industry">Business industry</label><input type="text" id="industry" name="industry" aria-describedby="industry-error" required data-empty="Enter your industry." ><div class="er" id="industry-error" role="alert"></div></div>
+<div class="f "><label for="website">Current website URL, if applicable</label><input type="text" id="website" name="website" aria-describedby="website-error" inputmode="url"><div class="er" id="website-error" role="alert"></div></div>
+<div class="f "><label for="package">Selected package</label><select id="package" name="package" aria-describedby="package-error" required data-empty="Choose a package, or “Not sure yet”." ><option value="">Select a package</option><option value="Essential">Essential, $1,500</option><option value="Professional">Professional, $2,500</option><option value="Signature">Signature, $4,000</option><option value="Enterprise">Enterprise, $6,000</option><option value="Website Care">Website Care, $200/month</option><option value="Not sure yet">Not sure yet</option></select><div class="er" id="package-error" role="alert"></div></div>
+<div class="f "><label for="budget">Project budget</label><select id="budget" name="budget" aria-describedby="budget-error" required data-empty="Choose a budget range." ><option value="">Select a range</option><option value="$1,500–$2,500">$1,500–$2,500</option><option value="$2,500–$4,000">$2,500–$4,000</option><option value="$4,000–$6,000">$4,000–$6,000</option><option value="$6,000 or more">$6,000 or more</option><option value="Monthly care only">Monthly care only</option><option value="Not sure yet">Not sure yet</option></select><div class="er" id="budget-error" role="alert"></div></div>
+<div class="f "><label for="launch">Desired launch date</label><input type="date" id="launch" name="launch" aria-describedby="launch-error" required data-empty="Choose a launch date." ><div class="er" id="launch-error" role="alert"></div></div>
+<div class="f "><label for="contact-method">Preferred contact method</label><select id="contact-method" name="contact-method" aria-describedby="contact-method-error" required data-empty="Choose how we should contact you." ><option value="">Select one</option><option value="Phone">Phone</option><option value="Email">Email</option><option value="Video call">Video call</option></select><div class="er" id="contact-method-error" role="alert"></div></div>
+<div class="f w"><label for="functionality">Required website functionality</label><input type="text" id="functionality" name="functionality" aria-describedby="functionality-error" required data-empty="List what the website needs to do." placeholder="For example: booking, online store, property search"><div class="er" id="functionality-error" role="alert"></div></div>
+<div class="f w"><label for="description">Project description</label><textarea id="description" name="description" aria-describedby="description-error" required data-empty="Tell us a little about the project." ></textarea><div class="er" id="description-error" role="alert"></div></div>
+</div><button class="b d" type="submit">Send Inquiry</button><p class="form-policy">Review our <a class="t" href="policies.html">Project Policies</a>.</p><p class="er status" role="alert"></p></form>
+<div id="confirmation" class="ok" tabindex="-1" hidden><h2>Thank you, <span class="who"></span>.</h2><p>We have your inquiry about <span class="what"></span>. Ruvant will contact you to arrange a phone or virtual consultation.</p><p>After we talk, you will receive a written proposal and estimated timeline.</p><p class="er preview">Preview mode: this form is not connected yet, so nothing was sent.</p></div></div></div></section>
+</div>
+</main>
+<footer>
+  <div class="fo">
+    <p>An independent design and development agency focused on quality, thoughtful design and personalized client experiences.</p>
+    <div><b>Explore</b><a href="index.html">Home</a><a href="services.html">Services</a><a href="work.html">Our Work</a><a href="pricing.html">Pricing</a><a href="process.html">Our Process</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div><b>Services</b><div class="c2"><a href="services.html#custom-website-design">Custom website design</a><a href="services.html#website-development">Website development</a><a href="services.html#website-redesign">Website redesign</a><a href="services.html#ecommerce-development">E-commerce development</a><a href="services.html#real-estate-websites">Real estate websites</a><a href="services.html#business-website-development">Business website development</a><a href="services.html#third-party-integrations">Third-party integrations</a><a href="services.html#website-maintenance-and-support">Website maintenance and support</a></div></div>
+    <div><b>Contact</b><a href="tel:+16783839713">(678) 383-9713</a><a href="mailto:HelloRuvantdigital@gmail.com">HelloRuvantdigital@gmail.com</a><br><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Facebook</a></div>
+  </div>
+  <div class="lg big" aria-hidden="true">ruvant.</div>
+  <div class="fb"><span>© 2026 Ruvant. All rights reserved.</span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a> <a href="policies.html">Project Policies</a></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
